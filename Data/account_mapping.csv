@@ -1,0 +1,10 @@
+Account,AccountName,Bucket,Sign
+4000,Revenue,Revenue,1
+5000,COGS,COGS,-1
+6010,Salaries,Opex,-1
+6020,Benefits,Opex,-1
+6030,Travel,Opex,-1
+6040,Software,Opex,-1
+6050,Utilities,Opex,-1
+6060,Rent,Opex,-1
+6070,Professional Services,Opex,-1

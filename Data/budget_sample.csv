@@ -1,0 +1,13 @@
+Month,Department,Account,AccountName,Amount
+2025-06-01,Sales,4000,Revenue,520000
+2025-06-01,Sales,5000,COGS,250000
+2025-06-01,Sales,6010,Salaries,120000
+2025-06-01,Sales,6030,Travel,14000
+2025-06-01,Sales,6040,Software,8000
+2025-06-01,Operations,4000,Revenue,480000
+2025-06-01,Operations,5000,COGS,230000
+2025-06-01,Operations,6010,Salaries,125000
+2025-06-01,Operations,6070,Professional Services,12000
+2025-07-01,Sales,4000,Revenue,540000
+2025-07-01,Sales,5000,COGS,255000
+2025-07-01,Sales,6030,Travel,15000
